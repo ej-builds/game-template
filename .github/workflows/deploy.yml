@@ -23,13 +23,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
+      # Note: Pages must be enabled once per repo (the new-game.sh script does it,
+      # or Settings -> Pages -> Source: "GitHub Actions"). The workflow token
+      # cannot create the Pages site itself - that API call needs repo admin.
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          # Auto-enables GitHub Pages on first run — no settings-page step needed.
-          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
