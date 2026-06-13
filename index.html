@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Game</title>
+<style>
+  :root{
+    --bg:#1a1d2e; --surface:#2a2f4a; --border:#3a3f5e;
+    --text:#f5efd6; --muted:#8e93b2;
+    --red:#ee3142; --yellow:#ffcb05; --green:#7ac74c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:system-ui,-apple-system,sans-serif;
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    padding:24px;
+  }
+  .card{
+    background:var(--surface); border:2px solid var(--border); border-radius:16px;
+    padding:48px 40px; max-width:520px; text-align:center;
+    box-shadow:0 16px 48px rgba(0,0,0,.4);
+  }
+  .dot{width:14px;height:14px;border-radius:50%;display:inline-block;margin:0 5px}
+  h1{font-size:34px;margin:22px 0 10px;letter-spacing:-.01em}
+  p{color:var(--muted);font-size:16px;line-height:1.6}
+  .hint{
+    margin-top:26px;background:var(--bg);border:1px dashed var(--border);
+    border-radius:8px;padding:14px 16px;font-size:14px;color:var(--muted);
+  }
+  .hint code{color:var(--yellow);font-family:ui-monospace,monospace;font-size:13px}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <span class="dot" style="background:var(--red)"></span>
+      <span class="dot" style="background:var(--yellow)"></span>
+      <span class="dot" style="background:var(--green)"></span>
+    </div>
+    <h1>New game starts here.</h1>
+    <p>This page is the placeholder. Everything you build replaces it — and every push goes live right here, automatically.</p>
+    <div class="hint">
+      First move: open <code>claude</code> in this folder and tell it what you're building.
+    </div>
+  </div>
+</body>
+</html>
