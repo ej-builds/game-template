@@ -18,7 +18,14 @@ Built with [Claude Code](https://claude.com/product/claude-code) as the build pa
 
 ## Starting a new game from this template
 
-- **On GitHub:** open the template repo → green **Use this template** button → name your new game → done. The first deploy runs itself.
-- **In the terminal:** `gh repo create ej-builds/NEW-GAME-NAME --public --template ej-builds/game-template --clone`
+**Easiest — one command** (from any folder with a copy of `new-game.sh`):
 
-Then open the folder, run `claude`, and tell it what you're building.
+```bash
+./new-game.sh racing-game
+```
+
+That creates the repo, enables Pages, kicks the first deploy, and clones it locally.
+
+**Or via the website:** template repo → green **Use this template** → name it → then one extra step: new repo → Settings → Pages → Source: **GitHub Actions** (then re-run the deploy in the Actions tab).
+
+Either way, then: open the folder, run `claude`, and tell it what you're building.
